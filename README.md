@@ -1,11 +1,11 @@
 # 비즈노트 (BizNote) — 국내 트랙 A 법인 실무 가이드 사이트
 
 사장님·1인 법인·소기업의 카드·경비, 차량·세제, 세금·신고 실무를 공식 규정과 숫자로 정리하는 한국어 정적 사이트입니다.
-`side-hustle/kr-blogs-plan.md`의 **트랙 A(1인 법인·소기업·자영업자 실무 해결사)** 초기 버전으로, 초기 가이드 5편과 사이트 뼈대·법적 페이지를 포함합니다.
+`side-hustle/kr-blogs-plan.md`의 **트랙 A(1인 법인·소기업·자영업자 실무 해결사)** 초기 버전으로, 초기 가이드 5편과 후속 2편(임원 보수·가지급금)까지 총 7편, 사이트 뼈대·법적 페이지를 포함합니다.
 
 - 브랜드(가칭): **비즈노트 (BizNote)** — "사장님·1인 법인 실무 가이드"
 - 기준일 / 확인일: **2026-12-16**
-- 도메인(가칭, 미등록): `https://biznote.kr` — 실제 도메인이 정해지면 아래 "도메인 바꾸기" 참고
+- 도메인(가칭, 미등록): `https://biznote.kr` — 2026-12-16 확인 결과 이 도메인은 다른 운영자의 Blogger 블로그가 사용 중입니다. 실제 도메인이 정해지면 아래 "도메인 바꾸기" 참고
 - 문의 메일(가칭): `hello@biznote.kr`
 
 ## 폴더 구조
@@ -27,15 +27,16 @@ kr-biz-site/
 ├─ assets/
 │   ├─ favicon.svg
 │   └─ og-default.png               1200×630 OG 이미지
-├─ articles/<slug>/index.html       초기 가이드 5편
+├─ articles/<slug>/index.html       가이드 7편
 └─ _tools/                          재빌드·검증 스크립트(정적 배포에는 영향 없음)
     ├─ build_site.py                페이지 셸·허브·법적 페이지·sitemap·RSS 생성
     ├─ content_a.py                 글 1~2편 본문 데이터
     ├─ content_b.py                 글 3~5편 본문 데이터
+    ├─ content_c.py                 글 6~7편 본문 데이터(임원 보수·퇴직금, 대표이사 가지급금)
     └─ validate.py                  HTML 태그 균형·내부 링크·JSON-LD·sitemap 검증
 ```
 
-## 초기 가이드 5편
+## 가이드 7편
 
 | # | slug | 제목 | 주제 |
 |---|------|------|------|
@@ -44,6 +45,8 @@ kr-biz-site/
 | 3 | `corporate-car-logbook-tax-limit-2026` | 법인차·업무용승용차 운행일지 작성 기준과 1,500만 원 비용 인정 한도 (2026) | 차량·세제 |
 | 4 | `corporate-car-green-payment-parking` | 법인차 바로녹색결제·공영주차장·다자녀 감면 적용 여부 정리 (2026) | 차량·세제 |
 | 5 | `tax-invoice-deadline-penalty-2026` | 전자세금계산서 발급 기한·수정발급·가산세 한눈에 정리 (2026) | 세금·신고 |
+| 6 | `executive-bonus-severance-tax-2026` | 임원 상여금·퇴직금 손금산입 요건과 정관·주주총회 정비 (2026) | 인사·급여 |
+| 7 | `ceo-provisional-payment-tax-2026` | 대표이사 가지급금 — 인정이자 4.6%, 지급이자 손금불산입, 상여처분까지 (2026) | 세금·신고 |
 
 모든 글에 공통으로 들어간 것:
 - 상단 일반 정보 고지 + 하단 면책 문구: "본 글은 공개된 법령과 공식 안내를 바탕으로 정리한 일반 정보이며, 개별 세무·법률·금융 자문이나 신고 대행이 아닙니다."
@@ -61,7 +64,7 @@ python3 _tools/build_site.py     # HTML·sitemap·rss 재생성
 python3 _tools/validate.py       # 태그 균형·내부 링크·앵커·JSON-LD·sitemap·면책 문구 검사
 ```
 
-`validate.py`가 `ALL CHECKS PASSED`를 내면 통과입니다. 글을 추가할 때는 `_tools/content_a.py`의 `ARTICLES` 목록에 글 데이터(slug, title, toc, body, faq, sources, related)를 넣고 `build_site.py`를 실행합니다.
+`validate.py`가 `ALL CHECKS PASSED`를 내면 통과입니다. 글을 추가할 때는 `_tools/content_a.py`(또는 `content_b.py`·`content_c.py`)의 `ARTICLES` 목록에 글 데이터(slug, title, toc, body, faq, sources, related)를 넣고 `build_site.py`를 실행합니다.
 
 ## 도메인·메일 바꾸기 (등록 후)
 

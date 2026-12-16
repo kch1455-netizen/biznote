@@ -615,6 +615,27 @@ a:hover {
   padding: 32px 34px;
 }
 
+.featured-thumb-link {
+  display: block;
+  margin-bottom: 22px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--navy-50);
+}
+
+.featured-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.featured-thumb-link:hover .featured-thumb {
+  transform: scale(1.02);
+}
+
 .card-meta-row {
   display: flex;
   flex-wrap: wrap;
@@ -860,6 +881,35 @@ a:hover {
   border-color: var(--navy-200);
   box-shadow: var(--shadow-md);
   color: inherit;
+}
+
+/* Cards with a leading 16:9 thumbnail */
+
+.card--thumb {
+  gap: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.card--thumb .card-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--navy-50);
+  border-bottom: 1px solid var(--line);
+}
+
+.card--thumb .card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  padding: 22px 24px 24px;
+}
+
+.card--thumb .card-content p {
+  flex: 1;
 }
 
 .upcoming-card {
@@ -1331,6 +1381,33 @@ a:hover {
 
 .article-body .update-note strong {
   color: var(--navy-900);
+}
+
+/* Article lead figure */
+
+.article-figure {
+  margin: 0 0 28px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+}
+
+.article-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.article-figure figcaption {
+  padding: 10px 16px;
+  border-top: 1px solid var(--line);
+  background: #fff;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
 }
 
 /* Tables */

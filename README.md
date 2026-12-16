@@ -26,14 +26,16 @@ kr-biz-site/
 ├─ .nojekyll                        GitHub Pages Jekyll 처리 생략
 ├─ assets/
 │   ├─ favicon.svg
-│   └─ og-default.png               1200×630 OG 이미지
+│   ├─ og-default.png               1200×630 OG 이미지
+│   └─ images/articles/             글 대표 일러스트 7장(1200×675)·카드 썸네일 7장(640×360)
 ├─ articles/<slug>/index.html       가이드 7편
 └─ _tools/                          재빌드·검증 스크립트(정적 배포에는 영향 없음)
     ├─ build_site.py                페이지 셸·허브·법적 페이지·sitemap·RSS 생성
     ├─ content_a.py                 글 1~2편 본문 데이터
     ├─ content_b.py                 글 3~5편 본문 데이터
     ├─ content_c.py                 글 6~7편 본문 데이터(임원 보수·퇴직금, 대표이사 가지급금)
-    └─ validate.py                  HTML 태그 균형·내부 링크·JSON-LD·sitemap 검증
+    ├─ validate.py                  HTML 태그 균형·내부 링크·JSON-LD·sitemap 검증
+    └─ image_sources/               대표 일러스트 원본 PNG(배포 제외)
 ```
 
 ## 가이드 7편

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>비즈노트 — 사장님·1인 법인 실무 가이드</title>
+    <link>https://biznote.kr/</link>
+    <atom:link href="https://biznote.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <description>법인카드·법인차·세금계산서·주차 감면 실무를 공식 규정과 숫자로 정리한 한국어 실무 가이드.</description>
+    <language>ko</language>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>소기업확인서로 법인카드 연회비·한도 우대받는 방법 (2026)</title>
+      <link>https://biznote.kr/articles/small-business-corporate-card-guide/</link>
+      <guid isPermaLink="true">https://biznote.kr/articles/small-business-corporate-card-guide/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>카드·경비</category>
+      <description>법인카드 혜택이 0.5%로 막히는 이유와 소기업확인서로 풀리는 범위, 중소기업현황정보시스템 발급 절차·유효기간, 롯데·IBK·현대·신한·우리 카드 조건과 연회비 손익분기 계산까지 2026년 12월 기준으로 정리합니다.</description>
+    </item>
+    <item>
+      <title>개인명의·법인명의 우리카드/신한/국민 법인카드 사용내역 조회 방법 (2026)</title>
+      <link>https://biznote.kr/articles/corporate-card-usage-history-check/</link>
+      <guid isPermaLink="true">https://biznote.kr/articles/corporate-card-usage-history-check/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>카드·경비</category>
+      <description>카드가 법인 명의인지 대표자 개인 명의인지에 따라 조회 경로가 다릅니다. 우리카드·신한카드·KB국민카드의 기업 홈페이지·앱 메뉴, 관리자 권한별 조회 범위, 이용대금명세서와 홈택스 사업용 신용카드 조회까지 2026년 12월 기준으로 정리합니다.</description>
+    </item>
+    <item>
+      <title>법인차·업무용승용차 운행일지 작성 기준과 1,500만 원 비용 인정 한도 (2026)</title>
+      <link>https://biznote.kr/articles/corporate-car-logbook-tax-limit-2026/</link>
+      <guid isPermaLink="true">https://biznote.kr/articles/corporate-car-logbook-tax-limit-2026/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>차량·세제</category>
+      <description>운행일지를 안 쓰면 법인차 비용이 어디서 잘리는지, 1,500만 원과 감가상각 800만 원 한도, 업무전용자동차보험·연두색 번호판 요건, 운행일지 필수 기재 항목과 계산 사례를 2026년 12월 시행 법령 기준으로 정리합니다.</description>
+    </item>
+    <item>
+      <title>법인차 바로녹색결제·공영주차장·다자녀 감면 적용 여부 정리 (2026)</title>
+      <link>https://biznote.kr/articles/corporate-car-green-payment-parking/</link>
+      <guid isPermaLink="true">https://biznote.kr/articles/corporate-car-green-payment-parking/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>차량·세제</category>
+      <description>서울시 공영주차장 바로녹색결제에 법인차를 등록하는 방법과 법인차에 적용되는 감면, 다둥이·다자녀 50%가 서울시설공단·KN PARK·인천공항·수서역에서 각각 되는지 공식 안내 기준으로 정리합니다.</description>
+    </item>
+    <item>
+      <title>전자세금계산서 발급 기한·수정발급·가산세 한눈에 정리 (2026)</title>
+      <link>https://biznote.kr/articles/tax-invoice-deadline-penalty-2026/</link>
+      <guid isPermaLink="true">https://biznote.kr/articles/tax-invoice-deadline-penalty-2026/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>세금·신고</category>
+      <description>전자세금계산서 의무발급 대상(개인사업자 8,000만 원 기준), 공급일 다음 달 10일 발급기한과 다음 날 전송기한, 지연발급 1%·미발급 2% 가산세와 한도, 수정세금계산서 6가지 사유별 작성일·기한을 2026년 시행 법령 기준으로 정리합니다.</description>
+    </item>
+  </channel>
+</rss>

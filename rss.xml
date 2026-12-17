@@ -4,9 +4,9 @@
     <title>비즈노트 — 사장님·1인 법인 실무 가이드</title>
     <link>https://biznote.kr/</link>
     <atom:link href="https://biznote.kr/rss.xml" rel="self" type="application/rss+xml"/>
-    <description>법인카드·법인차·세금계산서·주차 감면·임원 보수·가지급금 실무를 공식 규정과 숫자로 정리한 한국어 실무 가이드.</description>
+    <description>법인카드·법인차·세금계산서·주차 감면·임원 보수·가지급금·급여와 배당 실무를 공식 규정과 숫자로 정리한 한국어 실무 가이드.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
     <item>
       <title>소기업확인서로 법인카드 0.5% 상한 풀고 혜택 받는 방법 (2026)</title>
       <link>https://biznote.kr/articles/small-business-corporate-card-guide/</link>
@@ -62,6 +62,14 @@
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>세금·신고</category>
       <description>대표이사 가지급금이 생기는 이유, 인정이자 계산(가지급금 적수×당좌대출이자율 4.6%÷365)과 3억 원·5% 기준, 지급이자 손금불산입 산식, 회수하지 않은 잔액의 익금산입과 상여처분, 상환·상계·보수 정산 순서를 2026년 시행 법령 기준으로 정리합니다.</description>
+    </item>
+    <item>
+      <title>1인 법인 대표 급여 vs 배당 — 2026년 법인세·건보료까지 넣은 손익분기</title>
+      <link>https://biznote.kr/articles/one-person-corp-salary-vs-dividend-2026/</link>
+      <guid isPermaLink="true">https://biznote.kr/articles/one-person-corp-salary-vs-dividend-2026/</guid>
+      <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
+      <category>세금·신고</category>
+      <description>1인 법인 대표가 이익을 급여로 받을 때와 배당으로 받을 때의 2026년 총부담을 법인세(10·20·22·25%), 근로소득세, 배당소득세 15.4%, 건강보험료 7.19%, 국민연금 9.5%까지 넣어 계산합니다. 무보수 대표의 지역가입자 전환과 건보료, 배당 2,000만 원 종합과세 문턱과 배당가산 10%, 이익 규모별 급여·배당·유보 조합, 성실신고확인 대상 소규모 법인의 20% 세율, 정관·주주총회와 원천세 신고 루틴까지.</description>
     </item>
   </channel>
 </rss>

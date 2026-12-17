@@ -2,71 +2,71 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>비즈노트 — 사장님·1인 법인 실무 가이드</title>
-    <link>https://biznote.kr/</link>
-    <atom:link href="https://biznote.kr/rss.xml" rel="self" type="application/rss+xml"/>
+    <link>https://biznote.kch1455.workers.dev/</link>
+    <atom:link href="https://biznote.kch1455.workers.dev/rss.xml" rel="self" type="application/rss+xml"/>
     <description>법인카드·법인차·세금계산서·주차 감면·임원 보수·가지급금·급여와 배당 실무를 공식 규정과 숫자로 정리한 한국어 실무 가이드.</description>
     <language>ko</language>
     <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
     <item>
       <title>소기업확인서로 법인카드 0.5% 상한 풀고 혜택 받는 방법 (2026)</title>
-      <link>https://biznote.kr/articles/small-business-corporate-card-guide/</link>
-      <guid isPermaLink="true">https://biznote.kr/articles/small-business-corporate-card-guide/</guid>
+      <link>https://biznote.kch1455.workers.dev/articles/small-business-corporate-card-guide/</link>
+      <guid isPermaLink="true">https://biznote.kch1455.workers.dev/articles/small-business-corporate-card-guide/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>카드·경비</category>
       <description>법인카드 혜택이 0.5%에서 막히는 법적 구조와 소기업확인서로 풀리는 범위, 업종별 소기업 판정과 반려 사유, 중소기업현황정보시스템 발급·유효기간, 롯데·IBK·현대·신한·우리 카드 조건 비교, 연회비 손익분기와 카드 포인트의 회사 귀속 문제까지 2026년 12월 기준으로 짚습니다.</description>
     </item>
     <item>
       <title>개인명의·법인명의 우리카드/신한/국민 법인카드 사용내역 조회 방법 (2026)</title>
-      <link>https://biznote.kr/articles/corporate-card-usage-history-check/</link>
-      <guid isPermaLink="true">https://biznote.kr/articles/corporate-card-usage-history-check/</guid>
+      <link>https://biznote.kch1455.workers.dev/articles/corporate-card-usage-history-check/</link>
+      <guid isPermaLink="true">https://biznote.kch1455.workers.dev/articles/corporate-card-usage-history-check/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>카드·경비</category>
       <description>카드가 법인 명의인지 대표자 개인 명의인지에 따라 조회 경로가 다릅니다. 우리카드·신한카드·KB국민카드의 기업 홈페이지·앱 메뉴, 관리자 권한별 조회 범위, 이용대금명세서와 홈택스 사업용 신용카드 조회까지 2026년 12월 기준으로 정리합니다.</description>
     </item>
     <item>
       <title>법인차·업무용승용차 운행일지 작성 기준과 1,500만 원 비용 인정 한도 (2026)</title>
-      <link>https://biznote.kr/articles/corporate-car-logbook-tax-limit-2026/</link>
-      <guid isPermaLink="true">https://biznote.kr/articles/corporate-car-logbook-tax-limit-2026/</guid>
+      <link>https://biznote.kch1455.workers.dev/articles/corporate-car-logbook-tax-limit-2026/</link>
+      <guid isPermaLink="true">https://biznote.kch1455.workers.dev/articles/corporate-car-logbook-tax-limit-2026/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>차량·세제</category>
       <description>운행일지를 안 쓰면 법인차 비용이 어디서 잘리는지, 1,500만 원과 감가상각 800만 원 한도, 업무전용자동차보험·연두색 번호판 요건, 운행일지 필수 기재 항목과 계산 사례를 2026년 12월 시행 법령 기준으로 정리합니다.</description>
     </item>
     <item>
       <title>법인차 바로녹색결제·공영주차장·다자녀 감면 적용 여부 정리 (2026)</title>
-      <link>https://biznote.kr/articles/corporate-car-green-payment-parking/</link>
-      <guid isPermaLink="true">https://biznote.kr/articles/corporate-car-green-payment-parking/</guid>
+      <link>https://biznote.kch1455.workers.dev/articles/corporate-car-green-payment-parking/</link>
+      <guid isPermaLink="true">https://biznote.kch1455.workers.dev/articles/corporate-car-green-payment-parking/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>차량·세제</category>
       <description>서울시 공영주차장 바로녹색결제에 법인차를 등록하는 방법과 법인차에 적용되는 감면, 다둥이·다자녀 50%가 서울시설공단·KN PARK·인천공항·수서역에서 각각 되는지 공식 안내 기준으로 정리합니다.</description>
     </item>
     <item>
       <title>전자세금계산서 발급 기한·수정발급·가산세 한눈에 정리 (2026)</title>
-      <link>https://biznote.kr/articles/tax-invoice-deadline-penalty-2026/</link>
-      <guid isPermaLink="true">https://biznote.kr/articles/tax-invoice-deadline-penalty-2026/</guid>
+      <link>https://biznote.kch1455.workers.dev/articles/tax-invoice-deadline-penalty-2026/</link>
+      <guid isPermaLink="true">https://biznote.kch1455.workers.dev/articles/tax-invoice-deadline-penalty-2026/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>세금·신고</category>
       <description>전자세금계산서 의무발급 대상(개인사업자 8,000만 원 기준), 공급일 다음 달 10일 발급기한과 다음 날 전송기한, 지연발급 1%·미발급 2% 가산세와 한도, 수정세금계산서 6가지 사유별 작성일·기한을 2026년 시행 법령 기준으로 정리합니다.</description>
     </item>
     <item>
       <title>임원 상여금·퇴직금 손금산입 요건과 정관·주주총회 정비 (2026)</title>
-      <link>https://biznote.kr/articles/executive-bonus-severance-tax-2026/</link>
-      <guid isPermaLink="true">https://biznote.kr/articles/executive-bonus-severance-tax-2026/</guid>
+      <link>https://biznote.kch1455.workers.dev/articles/executive-bonus-severance-tax-2026/</link>
+      <guid isPermaLink="true">https://biznote.kch1455.workers.dev/articles/executive-bonus-severance-tax-2026/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>인사·급여</category>
       <description>임원 상여금이 이익처분·급여지급기준 초과로 손금불산입되는 세 가지 문턱, 정관과 주주총회로 지급기준을 정비하는 방법, 임원 퇴직금의 법인세 손금한도와 소득세 퇴직소득 한도가 서로 다른 계산식으로 갈리는 지점을 2026년 시행 법령 기준으로 정리합니다.</description>
     </item>
     <item>
       <title>대표이사 가지급금 — 인정이자 4.6%, 지급이자 손금불산입, 상여처분까지 (2026)</title>
-      <link>https://biznote.kr/articles/ceo-provisional-payment-tax-2026/</link>
-      <guid isPermaLink="true">https://biznote.kr/articles/ceo-provisional-payment-tax-2026/</guid>
+      <link>https://biznote.kch1455.workers.dev/articles/ceo-provisional-payment-tax-2026/</link>
+      <guid isPermaLink="true">https://biznote.kch1455.workers.dev/articles/ceo-provisional-payment-tax-2026/</guid>
       <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
       <category>세금·신고</category>
       <description>대표이사 가지급금이 생기는 이유, 인정이자 계산(가지급금 적수×당좌대출이자율 4.6%÷365)과 3억 원·5% 기준, 지급이자 손금불산입 산식, 회수하지 않은 잔액의 익금산입과 상여처분, 상환·상계·보수 정산 순서를 2026년 시행 법령 기준으로 정리합니다.</description>
     </item>
     <item>
       <title>1인 법인 대표 급여 vs 배당 — 2026년 법인세·건보료까지 넣은 손익분기</title>
-      <link>https://biznote.kr/articles/one-person-corp-salary-vs-dividend-2026/</link>
-      <guid isPermaLink="true">https://biznote.kr/articles/one-person-corp-salary-vs-dividend-2026/</guid>
+      <link>https://biznote.kch1455.workers.dev/articles/one-person-corp-salary-vs-dividend-2026/</link>
+      <guid isPermaLink="true">https://biznote.kch1455.workers.dev/articles/one-person-corp-salary-vs-dividend-2026/</guid>
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
       <category>세금·신고</category>
       <description>1인 법인 대표가 이익을 급여로 받을 때와 배당으로 받을 때의 2026년 총부담을 법인세(10·20·22·25%), 근로소득세, 배당소득세 15.4%, 건강보험료 7.19%, 국민연금 9.5%까지 넣어 계산합니다. 무보수 대표의 지역가입자 전환과 건보료, 배당 2,000만 원 종합과세 문턱과 배당가산 10%, 이익 규모별 급여·배당·유보 조합, 성실신고확인 대상 소규모 법인의 20% 세율, 정관·주주총회와 원천세 신고 루틴까지.</description>

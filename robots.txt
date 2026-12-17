@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://biznote.kr/sitemap.xml
+Sitemap: https://biznote.kch1455.workers.dev/sitemap.xml

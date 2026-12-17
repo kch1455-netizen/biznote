@@ -5,8 +5,8 @@
 
 - 브랜드(가칭): **비즈노트 (BizNote)** — "사장님·1인 법인 실무 가이드"
 - 기준일 / 확인일: **2026-12-17**(8호), 2026-12-16(1~7호)
-- 도메인(가칭, 미등록): `https://biznote.kr` — 2026-12-16 확인 결과 이 도메인은 다른 운영자의 Blogger 블로그가 사용 중입니다. 실제 도메인이 정해지면 아래 "도메인 바꾸기" 참고
-- 문의 메일(가칭): `hello@biznote.kr`
+- 도메인(라이브): `https://biznote.kch1455.workers.dev` (2026-12-17부터 모든 기준 URL을 이 주소로 통일). `biznote.kr`은 2026-12-16 확인 결과 다른 운영자의 Blogger 블로그가 사용 중이므로 쓰지 않습니다. 도메인을 새로 등록하면 아래 "도메인 바꾸기" 참고
+- 문의 메일(가칭): `hello@biznote.kr` (도메인 미등록 — 실제 수신은 확인 필요)
 
 ## 폴더 구조
 
@@ -74,7 +74,7 @@ python3 _tools/validate.py       # 태그 균형·내부 링크·앵커·JSON-LD
 
 도메인이 정해지면 다음을 새 값으로 바꿉니다.
 
-1. `_tools/build_site.py`의 `BASE`(현재 `https://biznote.kr`), `EMAIL`(현재 `hello@biznote.kr`) — canonical·og:url·JSON-LD·sitemap·rss·본문 메일 링크에 일괄 반영됩니다.
+1. `_tools/build_site.py`의 `BASE`(현재 `https://biznote.kch1455.workers.dev`), `EMAIL`(현재 `hello@biznote.kr`) — canonical·og:url·JSON-LD·sitemap·rss·본문 메일 링크에 일괄 반영됩니다. `SITE_HOST`는 `BASE`에서 자동으로 따라갑니다.
 2. `robots.txt`의 `Sitemap:` 줄, `assets/og-default.png`의 하단 도메인 문구(다시 생성하거나 이미지만 교체).
 3. `python3 _tools/build_site.py && python3 _tools/validate.py` 재실행.
 

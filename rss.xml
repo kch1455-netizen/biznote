@@ -4,9 +4,9 @@
     <title>비즈노트 — 사장님·1인 법인 실무 가이드</title>
     <link>https://biznote.kch1455.workers.dev/</link>
     <atom:link href="https://biznote.kch1455.workers.dev/rss.xml" rel="self" type="application/rss+xml"/>
-    <description>법인카드·법인차·세금계산서·주차 감면·임원 보수·가지급금·급여와 배당 실무를 공식 규정과 숫자로 정리한 한국어 실무 가이드.</description>
+    <description>법인카드·법인차·세금계산서·주차 감면·임원 보수·가지급금·급여와 배당·4대보험 실무를 공식 규정과 숫자로 정리한 한국어 실무 가이드.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:00:00 +0900</lastBuildDate>
     <item>
       <title>소기업확인서로 법인카드 0.5% 상한 풀고 혜택 받는 방법 (2026)</title>
       <link>https://biznote.kch1455.workers.dev/articles/small-business-corporate-card-guide/</link>
@@ -70,6 +70,14 @@
       <pubDate>Thu, 17 Dec 2026 09:00:00 +0900</pubDate>
       <category>세금·신고</category>
       <description>1인 법인 대표가 이익을 급여로 받을 때와 배당으로 받을 때의 2026년 총부담을 법인세(10·20·22·25%), 근로소득세, 배당소득세 15.4%, 건강보험료 7.19%, 국민연금 9.5%까지 넣어 계산합니다. 무보수 대표의 지역가입자 전환과 건보료, 배당 2,000만 원 종합과세 문턱과 배당가산 10%, 이익 규모별 급여·배당·유보 조합, 성실신고확인 대상 소규모 법인의 20% 세율, 정관·주주총회와 원천세 신고 루틴까지.</description>
+    </item>
+    <item>
+      <title>2026년 1인 법인·소기업 4대보험 요율과 취득신고 — 무보수 대표 건보료, 입사 신고 14일, 두루누리까지</title>
+      <link>https://biznote.kch1455.workers.dev/articles/corp-four-major-insurance-rates-2026/</link>
+      <guid isPermaLink="true">https://biznote.kch1455.workers.dev/articles/corp-four-major-insurance-rates-2026/</guid>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0900</pubDate>
+      <category>인사·급여</category>
+      <description>2026년 1인 법인·소기업 4대보험 요율(국민연금 9.5%, 건강보험 7.19%, 장기요양 0.9448%, 고용보험 1.8%+사업주 0.25%, 산재보험 평균 1.47%)과 기준소득월액 상·하한 41만~659만 원을 정리합니다. 대표 월급 0원일 때 지역가입자로 전환되어 재산·배당소득에 붙는 건강보험료, 무보수와 월 200·300·400만 원 급여의 손익분기, 직원 입사 시 건강보험 14일과 국민연금·고용·산재 다음 달 15일의 기한 차이와 지연 과태료, 일용·단시간 근로자 가입 기준, 2026년 두루누리 사회보험료 지원(10인 미만·월 270만 원 미만·80%)의 제외 요건까지 법령 원문과 공단 안내로 확인했습니다.</description>
     </item>
   </channel>
 </rss>
